@@ -1,4 +1,4 @@
-:HL["/FooladWashe/_next/static/chunks/13lzx1jxt74_n.css","style"]
+:HL["/FooladWashe/_next/static/chunks/0o8hczhf6f075.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"1PDa97oMZi7RrZj4MtsH5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"c7XlVcxLB--kGjCANiYBw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
