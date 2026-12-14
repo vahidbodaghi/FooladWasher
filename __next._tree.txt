@@ -1,4 +1,4 @@
 :HL["/FooladWashe/_next/static/chunks/0o8hczhf6f075.css","style"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(frontend)","h":32,"c":"$Q2"}]]
-0:{"b":"c7XlVcxLB--kGjCANiYBw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"pGsCMJqCzKz_5wfUSMaSD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
