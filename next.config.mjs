@@ -3,7 +3,7 @@
 const nextConfig = {
   output: "export",
 
-  basePath: "/FooladWashe",
+  basePath: "/FooladWasher",
 
   images: {
     unoptimized: true,

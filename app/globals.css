@@ -1,4 +1,6 @@
-
+body {
+  background: red !important;
+}
 @import "tailwindcss";
 
 :root {
@@ -14,6 +16,8 @@
   --accent: #f26b21;
   --accent-hover: #d9560f;
 }
+
+
 
 .dark {
   --background: #0b1220;
